@@ -78,6 +78,6 @@ Skills/tools currently in active use:
 
 
 
-_57 skills registered. 16 are active/surfaced per session (including xurl, weather, openai-whisper, peekaboo, apple-notes). The remaining 41 are installed but not exposed — ask to enable any._
+_53 skills registered (directory count). 16 are active/surfaced per session (including xurl, weather, openai-whisper, peekaboo, apple-notes). The remaining 37 are installed but not exposed — ask to enable any. Note: runtime may report a higher count (57) due to registration vs. directory discrepancy — directory count (53) is ground truth._
 
 _Inactive/orphaned: `sag` (ElevenLabs TTS CLI) — installed globally, not surfaced, not configured. Jacob-era relic. ElevenLabs API key is live if you want to surface it._
